@@ -20,3 +20,6 @@
 <a href="https://github.com/lezzeta/CPP-Core-Learning/">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=lezzeta&repo=CPP-Core-Learning&theme=tokyonight" />
 </a>
+<a href="https://github.com/lezzeta/Battleship-Game-In-CPP/">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=lezzeta&repo=Battleship-Game-In-CPP&theme=dracula" />
+</a>
